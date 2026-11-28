@@ -1,4 +1,9 @@
 # SOC Analyst Level 1 Portfolio
-Aspiring SOC L1 Analyst documenting hands-on phishing,networking and SIEM investigations
+Aspiring SOC L1 Analyst documenting hands-on phishing, networking and SIEM investigations
 ## Labs Completed
--**Nov 27, 2026:** [Phishing Email Analysis](./Phishing-Analysis/01-phishing-lab.md)
+
+### Phishing and Email Analysis
+- [Phishing Email Analysis](./Phishing-Analysis/01-phishing-lab.md)
+  
+### Alert Triage and SIEM
+- [SOC L1 Alert Triage](./SOC-Team-Internals/01-alert-triage.md)
