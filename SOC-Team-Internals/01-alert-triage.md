@@ -1,4 +1,4 @@
-#SOC-Team-Internals - TryHackMe
+# SOC L1 Alert Triage - TryHackMe
 **Date:** November 28, 2026
 ## Investigation Summary and Key Takeaways
 - Accessed TryHackMe SIEM Dashboard table which contained time, name, severity, status, assignee, actions
